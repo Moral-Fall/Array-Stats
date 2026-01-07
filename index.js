@@ -50,7 +50,7 @@ console.log(getMin)
 function getMax(numbers) {
   // TODO
   let max = -Infinity;
-    if (const n of numbers) {
+    for (const n of numbers) {
       max = n;
     }
     return max
